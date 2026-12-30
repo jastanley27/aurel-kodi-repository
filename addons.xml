@@ -1,8 +1,8 @@
 <?xml version='1.0' encoding='utf-8'?>
-<addons><addon id="skin.aurel" name="AUREL" version="1.4.0" provider-name="AUREL Project">
+<addons><addon id="skin.aurel" name="AUREL" version="1.4.1" provider-name="AUREL Project">
   <requires>
     <import addon="xbmc.gui" version="5.17.0" />
-    <import addon="script.aurel.atmospheres" version="1.4.0" />
+    <import addon="script.aurel.atmospheres" version="1.4.1" />
   </requires>
   <extension point="xbmc.gui.skin" debugging="false">
     <res width="3840" height="2160" aspect="16:9" default="true" folder="xml" />
@@ -10,7 +10,8 @@
   <extension point="xbmc.addon.metadata">
     <summary lang="en_GB">Living Landscape: a cinematic, atmosphere-led skin for Kodi 21.</summary>
     <description lang="en_GB">AUREL is an original Kodi skin built around a living landscape that follows the season, the hour and the weather. Continue Watching connects to POV automatically when it is installed, and to your Kodi library otherwise.</description>
-    <news>1.4.0: Discover, Watchlist, Movie Night, your own Home menu, playback details, large sound and subtitle lists, playback check.
+    <news>1.4.1: says when only half of an update was installed, and clears away used installers.
+1.4.0: Discover, Watchlist, Movie Night, your own Home menu, playback details, large sound and subtitle lists, playback check.
 1.3.1: new typography, Orbitron and Crimson Pro.
 1.3.0: space views, views that change by themselves, music style, next episode, random episodes from the show page.</news>
     <platform>all</platform>
@@ -21,7 +22,7 @@
       <fanart>resources/fanart.jpg</fanart>
     </assets>
   </extension>
-</addon><addon id="script.aurel.atmospheres" name="AUREL Atmospheres" version="1.4.0" provider-name="AUREL Project">
+</addon><addon id="script.aurel.atmospheres" name="AUREL Atmospheres" version="1.4.1" provider-name="AUREL Project">
   <requires>
     <import addon="xbmc.python" version="3.0.1" />
   </requires>
