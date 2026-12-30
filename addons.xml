@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='utf-8'?>
+<addons><addon id="skin.aurel" name="AUREL" version="1.2.0" provider-name="AUREL Project">
+  <requires>
+    <import addon="xbmc.gui" version="5.17.0" />
+    <import addon="script.aurel.atmospheres" version="1.2.0" />
+  </requires>
+  <extension point="xbmc.gui.skin" debugging="false">
+    <res width="3840" height="2160" aspect="16:9" default="true" folder="xml" />
+  </extension>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="en_GB">Living Landscape: a cinematic, atmosphere-led skin for Kodi 21.</summary>
+    <description lang="en_GB">AUREL is an original Kodi skin built around a living landscape that follows the season, the hour and the weather. Continue Watching connects to POV automatically when it is installed, and to your Kodi library otherwise.</description>
+    <platform>all</platform>
+    <license>MIT AND CC0-1.0 AND OFL-1.1 AND ISC</license>
+    <source>https://github.com/jastanley27/aurel-kodi-repository</source>
+    <assets>
+      <icon>resources/icon.png</icon>
+      <fanart>resources/fanart.jpg</fanart>
+    </assets>
+  </extension>
+</addon><addon id="script.aurel.atmospheres" name="AUREL Atmospheres" version="1.2.0" provider-name="AUREL Project">
+  <requires>
+    <import addon="xbmc.python" version="3.0.1" />
+  </requires>
+  <extension point="xbmc.service" library="service.py" />
+  <extension point="xbmc.python.script" library="default.py"><provides>executable</provides></extension>
+  <extension point="kodi.context.item">
+    <menu id="kodi.core.main">
+      <item library="context.py">
+        <label>32040</label>
+        <visible>[String.IsEqual(ListItem.DBType,tvshow) | String.IsEqual(ListItem.DBType,season) | String.IsEqual(ListItem.DBType,episode)] + [Integer.IsGreater(ListItem.DBID,0) | String.StartsWith(ListItem.FolderPath,videodb://) | String.Contains(ListItem.FileNameAndPath,plugin.video.pov) | String.Contains(ListItem.FolderPath,plugin.video.pov)]</visible>
+      </item>
+    </menu>
+  </extension>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="en_GB">Ambient music and moving landscapes for AUREL.</summary>
+    <description lang="en_GB">Plays quiet, continuous music while you are in AUREL, or your own landscape videos behind Home and Atmospheres. It steps aside the moment you play something, and never touches your own queue.</description>
+    <platform>all</platform>
+    <license>MIT AND CC0-1.0</license>
+    <source>https://github.com/jastanley27/aurel-kodi-repository</source>
+    <assets><icon>resources/icon.png</icon><fanart>resources/fanart.jpg</fanart></assets>
+  </extension>
+</addon><addon id="repository.aurel" name="AUREL Repository" version="1.1.0" provider-name="AUREL Project">
+  <extension point="xbmc.addon.repository" name="AUREL Repository">
+    <dir>
+      <info compressed="false">https://jastanley27.github.io/aurel-kodi-repository/addons.xml</info>
+      <checksum verify="sha256">https://jastanley27.github.io/aurel-kodi-repository/addons.xml.sha256</checksum>
+      <datadir zip="true">https://jastanley27.github.io/aurel-kodi-repository/</datadir>
+      <hashes>false</hashes>
+    </dir>
+  </extension>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="en_GB">Installs and updates AUREL.</summary>
+    <description lang="en_GB">The official source for the AUREL skin and AUREL Atmospheres.</description>
+    <platform>all</platform>
+    <license>MIT</license>
+    <assets><icon>resources/icon.png</icon><fanart>resources/fanart.jpg</fanart></assets>
+  </extension>
+</addon></addons>
