@@ -2,487 +2,18 @@
 "format": 1,
 "quotes": [
 {
-"text": "The morning wind forever blows, the poem of creation is uninterrupted; but few are the ears that hear it.",
-"by": "Henry David Thoreau",
-"from": "Walden, 1854",
+"text": "Between that earth and that sky I felt erased, blotted out.",
+"by": "Willa Cather",
+"from": "My Ántonia, 1918",
+"season": "",
+"light": ""
+},
+{
+"text": "I’ll tell you how the sun rose, —\nA ribbon at a time.",
+"by": "Emily Dickinson",
+"from": "Poems, 1890",
 "season": "",
 "light": "dawn"
-},
-{
-"text": "The morning, which is the most memorable season of the day, is the awakening hour.",
-"by": "Henry David Thoreau",
-"from": "Walden, 1854",
-"season": "",
-"light": "dawn"
-},
-{
-"text": "Let us spend one day as deliberately as Nature, and not be thrown off the track by every nutshell and mosquito’s wing that falls on the rails.",
-"by": "Henry David Thoreau",
-"from": "Walden, 1854",
-"season": "",
-"light": ""
-},
-{
-"text": "The bullfrogs trump to usher in the night, and the note of the whippoorwill is borne on the rippling wind from over the water.",
-"by": "Henry David Thoreau",
-"from": "Walden, 1854",
-"season": "",
-"light": "night"
-},
-{
-"text": "A lake is the landscape’s most beautiful and expressive feature.",
-"by": "Henry David Thoreau",
-"from": "Walden, 1854",
-"season": "",
-"light": ""
-},
-{
-"text": "Ay, every leaf and twig and stone and cobweb sparkles now at mid-afternoon as when covered with dew in a spring morning.",
-"by": "Henry David Thoreau",
-"from": "Walden, 1854",
-"season": "",
-"light": ""
-},
-{
-"text": "Every motion of an oar or an insect produces a flash of light; and if an oar falls, how sweet the echo!",
-"by": "Henry David Thoreau",
-"from": "Walden, 1854",
-"season": "",
-"light": ""
-},
-{
-"text": "Nothing so fair, so pure, and at the same time so large, as a lake, perchance, lies on the surface of the earth.",
-"by": "Henry David Thoreau",
-"from": "Walden, 1854",
-"season": "",
-"light": ""
-},
-{
-"text": "A field of water betrays the spirit that is in the air.",
-"by": "Henry David Thoreau",
-"from": "Walden, 1854",
-"season": "",
-"light": ""
-},
-{
-"text": "White Pond and Walden are great crystals on the surface of the earth, Lakes of Light.",
-"by": "Henry David Thoreau",
-"from": "Walden, 1854",
-"season": "",
-"light": ""
-},
-{
-"text": "Rise free from care before the dawn, and seek adventures.",
-"by": "Henry David Thoreau",
-"from": "Walden, 1854",
-"season": "",
-"light": "dawn"
-},
-{
-"text": "Nature puts no question and answers none which we mortals ask.",
-"by": "Henry David Thoreau",
-"from": "Walden, 1854",
-"season": "",
-"light": ""
-},
-{
-"text": "The phenomena of the year take place every day in a pond on a small scale.",
-"by": "Henry David Thoreau",
-"from": "Walden, 1854",
-"season": "",
-"light": ""
-},
-{
-"text": "Many of the phenomena of Winter are suggestive of an inexpressible tenderness and fragile delicacy.",
-"by": "Henry David Thoreau",
-"from": "Walden, 1854",
-"season": "winter",
-"light": ""
-},
-{
-"text": "The brooks sing carols and glees to the spring.",
-"by": "Henry David Thoreau",
-"from": "Walden, 1854",
-"season": "spring",
-"light": ""
-},
-{
-"text": "The sinking sound of melting snow is heard in all dells, and the ice dissolves apace in the ponds.",
-"by": "Henry David Thoreau",
-"from": "Walden, 1854",
-"season": "winter",
-"light": ""
-},
-{
-"text": "A single gentle rain makes the grass many shades greener.",
-"by": "Henry David Thoreau",
-"from": "Walden, 1854",
-"season": "",
-"light": ""
-},
-{
-"text": "The life in us is like the water in the river.",
-"by": "Henry David Thoreau",
-"from": "Walden, 1854",
-"season": "",
-"light": ""
-},
-{
-"text": "Every tree sends its fibers forth in search of the Wild.",
-"by": "Henry David Thoreau",
-"from": "Walking, 1862",
-"season": "",
-"light": ""
-},
-{
-"text": "In the desert, pure air and solitude compensate for want of moisture and fertility.",
-"by": "Henry David Thoreau",
-"from": "Walking, 1862",
-"season": "",
-"light": ""
-},
-{
-"text": "In short, all good things are wild and free.",
-"by": "Henry David Thoreau",
-"from": "Walking, 1862",
-"season": "",
-"light": ""
-},
-{
-"text": "If there were no other vicissitudes than the seasons, our interest would never tire.",
-"by": "Henry David Thoreau",
-"from": "Excursions, 1863",
-"season": "",
-"light": ""
-},
-{
-"text": "The spruce, the hemlock, and the pine will not countenance despair.",
-"by": "Henry David Thoreau",
-"from": "Excursions, 1863",
-"season": "",
-"light": ""
-},
-{
-"text": "With the autumn begins in some measure a new spring.",
-"by": "Henry David Thoreau",
-"from": "Excursions, 1863",
-"season": "",
-"light": ""
-},
-{
-"text": "The landscape lies far and fair within, and the deepest thinker is the farthest traveled.",
-"by": "Henry David Thoreau",
-"from": "Excursions, 1863",
-"season": "",
-"light": ""
-},
-{
-"text": "The old world stands serenely behind the new, as one mountain yonder towers behind another, more dim and distant.",
-"by": "Henry David Thoreau",
-"from": "Excursions, 1863",
-"season": "",
-"light": ""
-},
-{
-"text": "The snow falls on every wood and field, and no crevice is forgotten; by the river and the pond, on the hill and in the valley.",
-"by": "Henry David Thoreau",
-"from": "Excursions, 1863",
-"season": "winter",
-"light": ""
-},
-{
-"text": "The trees are now repaying the earth with interest what they have taken from it.",
-"by": "Henry David Thoreau",
-"from": "Excursions, 1863",
-"season": "",
-"light": ""
-},
-{
-"text": "The rocks retain all night the warmth of the sun which they have absorbed.",
-"by": "Henry David Thoreau",
-"from": "Excursions, 1863",
-"season": "",
-"light": "night"
-},
-{
-"text": "The stars are the jewels of the night, and perchance surpass anything which day has to show.",
-"by": "Henry David Thoreau",
-"from": "Excursions, 1863",
-"season": "",
-"light": "night"
-},
-{
-"text": "How insupportable would be the days, if the night with its dews and darkness did not come to restore the drooping world.",
-"by": "Henry David Thoreau",
-"from": "Excursions, 1863",
-"season": "",
-"light": "night"
-},
-{
-"text": "The daylight fades, the color spell is broken, and the forest breathes free in the night breeze beneath the stars.",
-"by": "John Muir",
-"from": "My First Summer in the Sierra, 1911",
-"season": "",
-"light": "night"
-},
-{
-"text": "How fresh the woods are and calm after the last films of clouds have been wiped from the sky!",
-"by": "John Muir",
-"from": "My First Summer in the Sierra, 1911",
-"season": "",
-"light": ""
-},
-{
-"text": "Every day opens and closes like a flower, noiseless, effortless.",
-"by": "John Muir",
-"from": "My First Summer in the Sierra, 1911",
-"season": "",
-"light": ""
-},
-{
-"text": "The sunset very rich, flaming purple and crimson showing gloriously through the aisles of the woods.",
-"by": "John Muir",
-"from": "My First Summer in the Sierra, 1911",
-"season": "",
-"light": "golden"
-},
-{
-"text": "Every summer day is a workday to be confidently counted on, the short dashes of rain forming, not interruptions, but rests.",
-"by": "John Muir",
-"from": "Our National Parks, 1901",
-"season": "summer",
-"light": ""
-},
-{
-"text": "The clouds broke and vanished, not a crystal was left in the sky, and the stars shone out with pure and tranquil radiance.",
-"by": "John Muir",
-"from": "Steep Trails, 1918",
-"season": "",
-"light": "night"
-},
-{
-"text": "How beautiful seemed the golden sunbeams streaming through the woods between the warm brown boles of the cedars and pines!",
-"by": "John Muir",
-"from": "Steep Trails, 1918",
-"season": "",
-"light": ""
-},
-{
-"text": "Nature always wears the colors of the spirit.",
-"by": "Ralph Waldo Emerson",
-"from": "Nature, 1836",
-"season": "",
-"light": ""
-},
-{
-"text": "The health of the eye seems to demand a horizon.",
-"by": "Ralph Waldo Emerson",
-"from": "Nature, 1836",
-"season": "",
-"light": ""
-},
-{
-"text": "The long slender bars of cloud float like fishes in the sea of crimson light.",
-"by": "Ralph Waldo Emerson",
-"from": "Nature, 1836",
-"season": "",
-"light": ""
-},
-{
-"text": "A leaf, a drop, a crystal, a moment of time is related to the whole, and partakes of the perfection of the whole.",
-"by": "Ralph Waldo Emerson",
-"from": "Nature, 1836",
-"season": "",
-"light": ""
-},
-{
-"text": "The rainbow hills, the tender bluish mists, the luminous radiance of the spring, have the lotus charm.",
-"by": "Mary Austin",
-"from": "The Land of Little Rain, 1903",
-"season": "spring",
-"light": ""
-},
-{
-"text": "All streets of the mountains lead to the citadel; steep or slow they go up to the core of the hills.",
-"by": "Mary Austin",
-"from": "The Land of Little Rain, 1903",
-"season": "",
-"light": ""
-},
-{
-"text": "The still trees only gently bowed their heads, as if listening to the wind.",
-"by": "Dorothy Wordsworth",
-"from": "Journals, 1897",
-"season": "",
-"light": ""
-},
-{
-"text": "The woods extremely beautiful with all autumnal variety and softness.",
-"by": "Dorothy Wordsworth",
-"from": "Journals, 1897",
-"season": "autumn",
-"light": ""
-},
-{
-"text": "The moonlight lay upon the hills like snow.",
-"by": "Dorothy Wordsworth",
-"from": "Journals, 1897",
-"season": "",
-"light": ""
-},
-{
-"text": "The surface of the water quite still, like a dim mirror.",
-"by": "Dorothy Wordsworth",
-"from": "Journals, 1897",
-"season": "",
-"light": ""
-},
-{
-"text": "The moon shone like herrings in the water.",
-"by": "Dorothy Wordsworth",
-"from": "Journals, 1897",
-"season": "",
-"light": "night"
-},
-{
-"text": "A sweet sound of water falling into the quiet Lake.",
-"by": "Dorothy Wordsworth",
-"from": "Journals, 1897",
-"season": "",
-"light": ""
-},
-{
-"text": "Grasmere Lake a beautiful image of stillness, clear as glass, reflecting all things.",
-"by": "Dorothy Wordsworth",
-"from": "Journals, 1897",
-"season": "",
-"light": ""
-},
-{
-"text": "Earth and sky were so lovely that they melted our very hearts.",
-"by": "Dorothy Wordsworth",
-"from": "Journals, 1897",
-"season": "",
-"light": ""
-},
-{
-"text": "The stars in succession took their stations on the mountain-tops.",
-"by": "Dorothy Wordsworth",
-"from": "Journals, 1897",
-"season": "",
-"light": "night"
-},
-{
-"text": "Stray birds of summer come to my window to sing and fly away. And yellow leaves of autumn, which have no songs, flutter and fall there with a sigh.",
-"by": "Rabindranath Tagore",
-"from": "Stray Birds, 1916",
-"season": "",
-"light": ""
-},
-{
-"text": "If you shed tears when you miss the sun, you also miss the stars.",
-"by": "Rabindranath Tagore",
-"from": "Stray Birds, 1916",
-"season": "",
-"light": "night"
-},
-{
-"text": "Sorrow is hushed into peace in my heart like the evening among the silent trees.",
-"by": "Rabindranath Tagore",
-"from": "Stray Birds, 1916",
-"season": "",
-"light": "golden"
-},
-{
-"text": "The bird wishes it were a cloud. The cloud wishes it were a bird.",
-"by": "Rabindranath Tagore",
-"from": "Stray Birds, 1916",
-"season": "",
-"light": ""
-},
-{
-"text": "The stars are not afraid to appear like fireflies.",
-"by": "Rabindranath Tagore",
-"from": "Stray Birds, 1916",
-"season": "",
-"light": "night"
-},
-{
-"text": "Never be afraid of the moments — thus sings the voice of the everlasting.",
-"by": "Rabindranath Tagore",
-"from": "Stray Birds, 1916",
-"season": "",
-"light": ""
-},
-{
-"text": "Tiny grass, your steps are small, but you possess the earth under your tread.",
-"by": "Rabindranath Tagore",
-"from": "Stray Birds, 1916",
-"season": "",
-"light": ""
-},
-{
-"text": "The mist, like love, plays upon the heart of the hills and brings out surprises of beauty.",
-"by": "Rabindranath Tagore",
-"from": "Stray Birds, 1916",
-"season": "",
-"light": ""
-},
-{
-"text": "The grass seeks her crowd in the earth. The tree seeks his solitude of the sky.",
-"by": "Rabindranath Tagore",
-"from": "Stray Birds, 1916",
-"season": "",
-"light": ""
-},
-{
-"text": "What is this unseen flame of darkness whose sparks are the stars?",
-"by": "Rabindranath Tagore",
-"from": "Stray Birds, 1916",
-"season": "",
-"light": "night"
-},
-{
-"text": "The great earth makes herself hospitable with the help of the grass.",
-"by": "Rabindranath Tagore",
-"from": "Stray Birds, 1916",
-"season": "",
-"light": ""
-},
-{
-"text": "Be still, my heart, these great trees are prayers.",
-"by": "Rabindranath Tagore",
-"from": "Stray Birds, 1916",
-"season": "",
-"light": ""
-},
-{
-"text": "The cloud stood humbly in a corner of the sky. The morning crowned it with splendour.",
-"by": "Rabindranath Tagore",
-"from": "Stray Birds, 1916",
-"season": "",
-"light": "dawn"
-},
-{
-"text": "Do not linger to gather flowers to keep them, but walk on, for flowers will keep themselves blooming all your way.",
-"by": "Rabindranath Tagore",
-"from": "Stray Birds, 1916",
-"season": "",
-"light": ""
-},
-{
-"text": "Roots are the branches down in the earth. Branches are roots in the air.",
-"by": "Rabindranath Tagore",
-"from": "Stray Birds, 1916",
-"season": "",
-"light": ""
-},
-{
-"text": "Not hammerstrokes, but dance of the water sings the pebbles into perfection.",
-"by": "Rabindranath Tagore",
-"from": "Stray Birds, 1916",
-"season": "",
-"light": ""
 },
 {
 "text": "Leisure in its activity is work. The stillness of the sea stirs in waves.",
@@ -492,149 +23,23 @@
 "light": ""
 },
 {
-"text": "Silence will carry your voice like the nest that holds the sleeping birds.",
-"by": "Rabindranath Tagore",
-"from": "Stray Birds, 1916",
-"season": "",
-"light": ""
-},
-{
-"text": "Thoughts pass in my mind like flocks of ducks in the sky. I hear the voice of their wings.",
-"by": "Rabindranath Tagore",
-"from": "Stray Birds, 1916",
-"season": "",
-"light": ""
-},
-{
-"text": "The evening sky to me is like a window, and a lighted lamp, and a waiting behind it.",
-"by": "Rabindranath Tagore",
-"from": "Stray Birds, 1916",
-"season": "",
-"light": "golden"
-},
-{
-"text": "The day, with the noise of this little earth, drowns the silence of all worlds.",
-"by": "Rabindranath Tagore",
-"from": "Stray Birds, 1916",
-"season": "",
-"light": ""
-},
-{
-"text": "Night’s darkness is a bag that bursts with the gold of the dawn.",
-"by": "Rabindranath Tagore",
-"from": "Stray Birds, 1916",
-"season": "",
-"light": ""
-},
-{
-"text": "The bird-song is the echo of the morning light back from the earth.",
-"by": "Rabindranath Tagore",
-"from": "Stray Birds, 1916",
-"season": "",
-"light": "dawn"
-},
-{
-"text": "The night’s silence, like a deep lamp, is burning with the light of its milky way.",
-"by": "Rabindranath Tagore",
-"from": "Stray Birds, 1916",
+"text": "Till rising and gliding out I wander’d off by myself,\nIn the mystical moist night-air, and from time to time,\nLook’d up in perfect silence at the stars.",
+"by": "Walt Whitman",
+"from": "Drum-Taps, 1865",
 "season": "",
 "light": "night"
 },
 {
-"text": "I came to your shore as a stranger, I lived in your house as a guest, I leave your door as a friend, my earth.",
-"by": "Rabindranath Tagore",
-"from": "Stray Birds, 1916",
+"text": "Alone in the night\nOn a dark hill\nWith pines around me\nSpicy and still…",
+"by": "Sara Teasdale",
+"from": "Stars, 1920",
 "season": "",
-"light": ""
+"light": "night"
 },
 {
-"text": "Clouds come floating into my life from other days no longer to shed rain or usher storm but to give colour to my sunset sky.",
-"by": "Rabindranath Tagore",
-"from": "Stray Birds, 1916",
-"season": "",
-"light": "golden"
-},
-{
-"text": "The smell of the wet earth in the rain rises like a great chant of praise from the voiceless multitude of the insignificant.",
-"by": "Rabindranath Tagore",
-"from": "Stray Birds, 1916",
-"season": "",
-"light": ""
-},
-{
-"text": "Time is but the stream I go a-fishing in.",
+"text": "Ay, every leaf and twig and stone and cobweb sparkles now at mid-afternoon as when covered with dew in a spring morning.",
 "by": "Henry David Thoreau",
 "from": "Walden, 1854",
-"season": "",
-"light": ""
-},
-{
-"text": "Heaven is under our feet as well as over our heads.",
-"by": "Henry David Thoreau",
-"from": "Walden, 1854",
-"season": "",
-"light": ""
-},
-{
-"text": "Morning is when I am awake and there is a dawn in me.",
-"by": "Henry David Thoreau",
-"from": "Walden, 1854",
-"season": "",
-"light": "dawn"
-},
-{
-"text": "We need the tonic of wildness.",
-"by": "Henry David Thoreau",
-"from": "Walden, 1854",
-"season": "",
-"light": ""
-},
-{
-"text": "We can never have enough of nature.",
-"by": "Henry David Thoreau",
-"from": "Walden, 1854",
-"season": "",
-"light": ""
-},
-{
-"text": "The sun is but a morning star.",
-"by": "Henry David Thoreau",
-"from": "Walden, 1854",
-"season": "",
-"light": ""
-},
-{
-"text": "Only that day dawns to which we are awake.",
-"by": "Henry David Thoreau",
-"from": "Walden, 1854",
-"season": "",
-"light": "dawn"
-},
-{
-"text": "In wildness is the preservation of the world.",
-"by": "Henry David Thoreau",
-"from": "Walking, 1862",
-"season": "",
-"light": ""
-},
-{
-"text": "When we try to pick out anything by itself, we find it hitched to everything else in the universe.",
-"by": "John Muir",
-"from": "My First Summer in the Sierra, 1911",
-"season": "",
-"light": ""
-},
-{
-"text": "Climb the mountains and get their good tidings.",
-"by": "John Muir",
-"from": "Our National Parks, 1901",
-"season": "",
-"light": ""
-},
-{
-"text": "Nature’s peace will flow into you as sunshine flows into trees.",
-"by": "John Muir",
-"from": "Our National Parks, 1901",
 "season": "",
 "light": ""
 },
@@ -646,359 +51,23 @@
 "light": ""
 },
 {
-"text": "Everybody needs beauty as well as bread, places to play in and pray in, where Nature may heal and cheer and give strength to body and soul alike.",
-"by": "John Muir",
-"from": "The Yosemite, 1912",
-"season": "",
-"light": ""
-},
-{
-"text": "In the woods, we return to reason and faith.",
-"by": "Ralph Waldo Emerson",
-"from": "Nature, 1836",
-"season": "",
-"light": ""
-},
-{
-"text": "In joy or sadness, flowers are our constant friends.",
-"by": "Kakuzo Okakura",
-"from": "The Book of Tea, 1906",
-"season": "",
-"light": ""
-},
-{
-"text": "A violent wind does not last for a whole morning; a sudden rain does not last for the whole day.",
-"by": "Lao Tzu",
-"from": "Tao Teh King, tr. James Legge, 1891",
-"season": "",
-"light": ""
-},
-{
-"text": "The highest excellence is like (that of) water.",
-"by": "Lao Tzu",
-"from": "Tao Teh King, tr. James Legge, 1891",
-"season": "",
-"light": ""
-},
-{
-"text": "A light exists in spring\nNot present on the year\nAt any other period.",
-"by": "Emily Dickinson",
-"from": "Poems, 1896",
-"season": "spring",
-"light": ""
-},
-{
-"text": "To make a prairie it takes a clover and one bee,\nOne clover, and a bee,\nAnd revery.",
-"by": "Emily Dickinson",
-"from": "Poems, 1896",
-"season": "",
-"light": ""
-},
-{
-"text": "Who has seen the wind?\nNeither I nor you:\nBut when the leaves hang trembling\nThe wind is passing thro’.",
-"by": "Christina Rossetti",
-"from": "Sing-Song, 1872",
-"season": "",
-"light": ""
-},
-{
-"text": "There will come soft rains and the smell of the ground,\nAnd swallows circling with their shimmering sound…",
-"by": "Sara Teasdale",
-"from": "Flame and Shadow, 1920",
-"season": "",
-"light": ""
-},
-{
-"text": "Not the law, but the land sets the limit.",
-"by": "Mary Austin",
-"from": "The Land of Little Rain, 1903",
-"season": "",
-"light": ""
-},
-{
-"text": "Light, my light, the world-filling light, the eye-kissing light, heart-sweetening light!",
+"text": "The grass seeks her crowd in the earth. The tree seeks his solitude of the sky.",
 "by": "Rabindranath Tagore",
-"from": "Gitanjali, 1912",
+"from": "Stray Birds, 1916",
 "season": "",
 "light": ""
 },
 {
-"text": "To the attentive eye, each moment of the year has its own beauty, and in the same field, it beholds, every hour, a picture which was never seen before.",
-"by": "Ralph Waldo Emerson",
-"from": "Nature, 1836",
-"season": "",
-"light": ""
-},
-{
-"text": "If the stars should appear one night in a thousand years, how would men believe and adore…",
-"by": "Ralph Waldo Emerson",
-"from": "Nature, 1836",
-"season": "",
-"light": "night"
-},
-{
-"text": "The stars awaken a certain reverence, because though always present, they are inaccessible…",
-"by": "Ralph Waldo Emerson",
-"from": "Nature, 1836",
-"season": "",
-"light": "night"
-},
-{
-"text": "There’s a certain slant of light,\nOn winter afternoons…",
-"by": "Emily Dickinson",
-"from": "Poems, 1890",
-"season": "winter",
-"light": ""
-},
-{
-"text": "The morns are meeker than they were,\nThe nuts are getting brown…",
-"by": "Emily Dickinson",
-"from": "Poems, 1890",
-"season": "autumn",
-"light": "dawn"
-},
-{
-"text": "I’ll tell you how the sun rose, —\nA ribbon at a time.",
-"by": "Emily Dickinson",
-"from": "Poems, 1890",
+"text": "Only that day dawns to which we are awake.",
+"by": "Henry David Thoreau",
+"from": "Walden, 1854",
 "season": "",
 "light": "dawn"
 },
 {
-"text": "The moon was but a chin of gold\nA night or two ago…",
-"by": "Emily Dickinson",
-"from": "Poems, 1896",
-"season": "",
-"light": "night"
-},
-{
-"text": "Hope is the thing with feathers\nThat perches in the soul…",
-"by": "Emily Dickinson",
-"from": "Poems, 1891",
-"season": "",
-"light": ""
-},
-{
-"text": "I believe a leaf of grass is no less than the journey work of the stars…",
-"by": "Walt Whitman",
-"from": "Leaves of Grass, 1891",
-"season": "",
-"light": "night"
-},
-{
-"text": "Till rising and gliding out I wander’d off by myself,\nIn the mystical moist night-air, and from time to time,\nLook’d up in perfect silence at the stars.",
-"by": "Walt Whitman",
-"from": "Drum-Taps, 1865",
-"season": "",
-"light": "night"
-},
-{
-"text": "Give me the splendid silent sun with all his beams full-dazzling…",
-"by": "Walt Whitman",
-"from": "Drum-Taps, 1865",
-"season": "",
-"light": ""
-},
-{
-"text": "The cool night-air, all the influences, the silence, with those far-off eternal stars, do me good.",
-"by": "Walt Whitman",
-"from": "Specimen Days, 1882",
-"season": "",
-"light": "night"
-},
-{
-"text": "I linger long, enjoying the sundown, the glow, the streak’d sky, the heights, distances, shadows.",
-"by": "Walt Whitman",
-"from": "Specimen Days, 1882",
-"season": "",
-"light": "golden"
-},
-{
-"text": "Season of mists and mellow fruitfulness,\nClose bosom-friend of the maturing sun…",
-"by": "John Keats",
-"from": "To Autumn, 1820",
-"season": "autumn",
-"light": ""
-},
-{
-"text": "Alone in the night\nOn a dark hill\nWith pines around me\nSpicy and still…",
-"by": "Sara Teasdale",
-"from": "Stars, 1920",
-"season": "",
-"light": "night"
-},
-{
-"text": "And a heaven full of stars\nOver my head,\nWhite and topaz\nAnd misty red…",
-"by": "Sara Teasdale",
-"from": "Stars, 1920",
-"season": "",
-"light": "night"
-},
-{
-"text": "I know that I\nAm honored to be\nWitness\nOf so much majesty.",
-"by": "Sara Teasdale",
-"from": "Stars, 1920",
-"season": "",
-"light": ""
-},
-{
-"text": "We reach forth and strain every nerve, but we seize only a bit of the curtain that hides the infinite from us.",
-"by": "Maria Mitchell",
-"from": "Life, Letters, and Journals, 1896",
-"season": "",
-"light": ""
-},
-{
-"text": "Look round at the courses of the stars, as if thou wert going along with them…",
-"by": "Marcus Aurelius",
-"from": "Thoughts, tr. George Long, 1862",
-"season": "",
-"light": "night"
-},
-{
-"text": "Frequently consider the connection of all things in the universe and their relation to one another.",
-"by": "Marcus Aurelius",
-"from": "Thoughts, tr. George Long, 1862",
-"season": "",
-"light": ""
-},
-{
-"text": "Give thyself time to learn something new and good, and cease to be whirled around.",
-"by": "Marcus Aurelius",
-"from": "Thoughts, tr. George Long, 1862",
-"season": "",
-"light": ""
-},
-{
-"text": "Everything harmonizes with me, which is harmonious to thee, O Universe.",
-"by": "Marcus Aurelius",
-"from": "Thoughts, tr. George Long, 1862",
-"season": "",
-"light": ""
-},
-{
-"text": "Time is like a river made up of the events which happen, and a violent stream…",
-"by": "Marcus Aurelius",
-"from": "Thoughts, tr. George Long, 1862",
-"season": "",
-"light": ""
-},
-{
-"text": "There is a pleasure in the pathless woods,\nThere is a rapture on the lonely shore,\nThere is society where none intrudes,\nBy the deep Sea, and music in its roar…",
-"by": "Lord Byron",
-"from": "Childe Harold’s Pilgrimage, 1818",
-"season": "",
-"light": ""
-},
-{
-"text": "And this our life, exempt from public haunt,\nFinds tongues in trees, books in the running brooks,\nSermons in stones, and good in everything.",
-"by": "William Shakespeare",
-"from": "As You Like It, 1623",
-"season": "",
-"light": ""
-},
-{
-"text": "Full many a glorious morning have I seen\nFlatter the mountain tops with sovereign eye…",
-"by": "William Shakespeare",
-"from": "Sonnet 33, 1609",
-"season": "",
-"light": "dawn"
-},
-{
-"text": "How sweet the moonlight sleeps upon this bank!",
-"by": "William Shakespeare",
-"from": "The Merchant of Venice, 1600",
-"season": "",
-"light": "night"
-},
-{
-"text": "We are such stuff\nAs dreams are made on…",
-"by": "William Shakespeare",
-"from": "The Tempest, 1623",
-"season": "",
-"light": ""
-},
-{
-"text": "I’m so glad I live in a world where there are Octobers.",
-"by": "L. M. Montgomery",
-"from": "Anne of Green Gables, 1908",
-"season": "autumn",
-"light": ""
-},
-{
-"text": "That is happiness; to be dissolved into something complete and great.",
-"by": "Willa Cather",
-"from": "My Ántonia, 1918",
-"season": "",
-"light": ""
-},
-{
-"text": "Between that earth and that sky I felt erased, blotted out.",
-"by": "Willa Cather",
-"from": "My Ántonia, 1918",
-"season": "",
-"light": ""
-},
-{
-"text": "And forget not that the earth delights to feel your bare feet and the winds long to play with your hair.",
-"by": "Kahlil Gibran",
-"from": "The Prophet, 1923",
-"season": "",
-"light": ""
-},
-{
-"text": "For the breath of life is in the sunlight and the hand of life is in the wind.",
-"by": "Kahlil Gibran",
-"from": "The Prophet, 1923",
-"season": "",
-"light": ""
-},
-{
-"text": "To melt and be like a running brook that sings its melody to the night.",
-"by": "Kahlil Gibran",
-"from": "The Prophet, 1923",
-"season": "",
-"light": "night"
-},
-{
-"text": "Night is a dead monotonous period under a roof; but in the open world it passes lightly, with its stars and dews and perfumes…",
-"by": "Robert Louis Stevenson",
-"from": "Travels with a Donkey, 1879",
-"season": "",
-"light": "night"
-},
-{
-"text": "And for all this, nature is never spent;\nThere lives the dearest freshness deep down things…",
-"by": "Gerard Manley Hopkins",
-"from": "Poems, 1918",
-"season": "",
-"light": ""
-},
-{
-"text": "Look at the stars! look, look up at the skies!",
-"by": "Gerard Manley Hopkins",
-"from": "Poems, 1918",
-"season": "",
-"light": "night"
-},
-{
-"text": "Haste not, be at rest, this Now is eternity.",
-"by": "Richard Jefferies",
-"from": "The Story of My Heart, 1883",
-"season": "",
-"light": ""
-},
-{
-"text": "By the sea, aware of the sun overhead, and the blue heaven, I feel that there is nothing between me and space.",
-"by": "Richard Jefferies",
-"from": "The Story of My Heart, 1883",
-"season": "",
-"light": ""
-},
-{
-"text": "Let the house be plain and simple, but in the midst of air and light.",
-"by": "Richard Jefferies",
-"from": "The Story of My Heart, 1883",
+"text": "The bird wishes it were a cloud. The cloud wishes it were a bird.",
+"by": "Rabindranath Tagore",
+"from": "Stray Birds, 1916",
 "season": "",
 "light": ""
 },
@@ -1010,9 +79,23 @@
 "light": ""
 },
 {
-"text": "Silence is audible to all men, at all times, and in all places.",
+"text": "For the breath of life is in the sunlight and the hand of life is in the wind.",
+"by": "Kahlil Gibran",
+"from": "The Prophet, 1923",
+"season": "",
+"light": ""
+},
+{
+"text": "The trees are now repaying the earth with interest what they have taken from it.",
 "by": "Henry David Thoreau",
-"from": "A Week on the Concord and Merrimack Rivers, 1849",
+"from": "Excursions, 1863",
+"season": "",
+"light": ""
+},
+{
+"text": "Stray birds of summer come to my window to sing and fly away. And yellow leaves of autumn, which have no songs, flutter and fall there with a sigh.",
+"by": "Rabindranath Tagore",
+"from": "Stray Birds, 1916",
 "season": "",
 "light": ""
 },
@@ -1031,23 +114,44 @@
 "light": "night"
 },
 {
-"text": "Awake! for Morning in the Bowl of Night\nHas flung the Stone that puts the Stars to Flight…",
-"by": "Omar Khayyam",
-"from": "Rubaiyat, tr. Edward FitzGerald, 1859",
+"text": "There’s a certain slant of light,\nOn winter afternoons…",
+"by": "Emily Dickinson",
+"from": "Poems, 1890",
+"season": "winter",
+"light": ""
+},
+{
+"text": "Nothing so fair, so pure, and at the same time so large, as a lake, perchance, lies on the surface of the earth.",
+"by": "Henry David Thoreau",
+"from": "Walden, 1854",
 "season": "",
 "light": ""
 },
 {
-"text": "Come forth into the light of things,\nLet Nature be your teacher.",
-"by": "William Wordsworth",
-"from": "Lyrical Ballads, 1798",
+"text": "In joy or sadness, flowers are our constant friends.",
+"by": "Kakuzo Okakura",
+"from": "The Book of Tea, 1906",
 "season": "",
 "light": ""
 },
 {
-"text": "If Winter comes, can Spring be far behind?",
-"by": "Percy Bysshe Shelley",
-"from": "Ode to the West Wind, 1820",
+"text": "How beautiful seemed the golden sunbeams streaming through the woods between the warm brown boles of the cedars and pines!",
+"by": "John Muir",
+"from": "Steep Trails, 1918",
+"season": "",
+"light": ""
+},
+{
+"text": "And forget not that the earth delights to feel your bare feet and the winds long to play with your hair.",
+"by": "Kahlil Gibran",
+"from": "The Prophet, 1923",
+"season": "",
+"light": ""
+},
+{
+"text": "And this our life, exempt from public haunt,\nFinds tongues in trees, books in the running brooks,\nSermons in stones, and good in everything.",
+"by": "William Shakespeare",
+"from": "As You Like It, 1623",
 "season": "",
 "light": ""
 },
@@ -1059,9 +163,2013 @@
 "light": "night"
 },
 {
+"text": "In wildness is the preservation of the world.",
+"by": "Henry David Thoreau",
+"from": "Walking, 1862",
+"season": "",
+"light": ""
+},
+{
+"text": "Time is like a river made up of the events which happen, and a violent stream…",
+"by": "Marcus Aurelius",
+"from": "Thoughts, tr. George Long, 1862",
+"season": "",
+"light": ""
+},
+{
+"text": "Everybody needs beauty as well as bread, places to play in and pray in, where Nature may heal and cheer and give strength to body and soul alike.",
+"by": "John Muir",
+"from": "The Yosemite, 1912",
+"season": "",
+"light": ""
+},
+{
+"text": "The moon shone like herrings in the water.",
+"by": "Dorothy Wordsworth",
+"from": "Journals, 1897",
+"season": "",
+"light": "night"
+},
+{
+"text": "To the attentive eye, each moment of the year has its own beauty, and in the same field, it beholds, every hour, a picture which was never seen before.",
+"by": "Ralph Waldo Emerson",
+"from": "Nature, 1836",
+"season": "",
+"light": ""
+},
+{
+"text": "Grasmere Lake a beautiful image of stillness, clear as glass, reflecting all things.",
+"by": "Dorothy Wordsworth",
+"from": "Journals, 1897",
+"season": "",
+"light": ""
+},
+{
+"text": "Rise free from care before the dawn, and seek adventures.",
+"by": "Henry David Thoreau",
+"from": "Walden, 1854",
+"season": "",
+"light": "dawn"
+},
+{
+"text": "We can never have enough of nature.",
+"by": "Henry David Thoreau",
+"from": "Walden, 1854",
+"season": "",
+"light": ""
+},
+{
+"text": "To melt and be like a running brook that sings its melody to the night.",
+"by": "Kahlil Gibran",
+"from": "The Prophet, 1923",
+"season": "",
+"light": "night"
+},
+{
+"text": "Silence will carry your voice like the nest that holds the sleeping birds.",
+"by": "Rabindranath Tagore",
+"from": "Stray Birds, 1916",
+"season": "",
+"light": ""
+},
+{
+"text": "There will come soft rains and the smell of the ground,\nAnd swallows circling with their shimmering sound…",
+"by": "Sara Teasdale",
+"from": "Flame and Shadow, 1920",
+"season": "",
+"light": ""
+},
+{
+"text": "I know that I\nAm honored to be\nWitness\nOf so much majesty.",
+"by": "Sara Teasdale",
+"from": "Stars, 1920",
+"season": "",
+"light": ""
+},
+{
+"text": "Roots are the branches down in the earth. Branches are roots in the air.",
+"by": "Rabindranath Tagore",
+"from": "Stray Birds, 1916",
+"season": "",
+"light": ""
+},
+{
+"text": "Not hammerstrokes, but dance of the water sings the pebbles into perfection.",
+"by": "Rabindranath Tagore",
+"from": "Stray Birds, 1916",
+"season": "",
+"light": ""
+},
+{
+"text": "Heaven is under our feet as well as over our heads.",
+"by": "Henry David Thoreau",
+"from": "Walden, 1854",
+"season": "",
+"light": ""
+},
+{
+"text": "How sweet the moonlight sleeps upon this bank!",
+"by": "William Shakespeare",
+"from": "The Merchant of Venice, 1600",
+"season": "",
+"light": "night"
+},
+{
+"text": "The life in us is like the water in the river.",
+"by": "Henry David Thoreau",
+"from": "Walden, 1854",
+"season": "",
+"light": ""
+},
+{
+"text": "The cloud stood humbly in a corner of the sky. The morning crowned it with splendour.",
+"by": "Rabindranath Tagore",
+"from": "Stray Birds, 1916",
+"season": "",
+"light": "dawn"
+},
+{
+"text": "Nature’s peace will flow into you as sunshine flows into trees.",
+"by": "John Muir",
+"from": "Our National Parks, 1901",
+"season": "",
+"light": ""
+},
+{
+"text": "A single gentle rain makes the grass many shades greener.",
+"by": "Henry David Thoreau",
+"from": "Walden, 1854",
+"season": "",
+"light": ""
+},
+{
+"text": "The smell of the wet earth in the rain rises like a great chant of praise from the voiceless multitude of the insignificant.",
+"by": "Rabindranath Tagore",
+"from": "Stray Birds, 1916",
+"season": "",
+"light": ""
+},
+{
+"text": "Nature always wears the colors of the spirit.",
+"by": "Ralph Waldo Emerson",
+"from": "Nature, 1836",
+"season": "",
+"light": ""
+},
+{
+"text": "The brooks sing carols and glees to the spring.",
+"by": "Henry David Thoreau",
+"from": "Walden, 1854",
+"season": "spring",
+"light": ""
+},
+{
+"text": "In the desert, pure air and solitude compensate for want of moisture and fertility.",
+"by": "Henry David Thoreau",
+"from": "Walking, 1862",
+"season": "",
+"light": ""
+},
+{
+"text": "The stars awaken a certain reverence, because though always present, they are inaccessible…",
+"by": "Ralph Waldo Emerson",
+"from": "Nature, 1836",
+"season": "",
+"light": "night"
+},
+{
+"text": "And a heaven full of stars\nOver my head,\nWhite and topaz\nAnd misty red…",
+"by": "Sara Teasdale",
+"from": "Stars, 1920",
+"season": "",
+"light": "night"
+},
+{
+"text": "Nature puts no question and answers none which we mortals ask.",
+"by": "Henry David Thoreau",
+"from": "Walden, 1854",
+"season": "",
+"light": ""
+},
+{
+"text": "Let the house be plain and simple, but in the midst of air and light.",
+"by": "Richard Jefferies",
+"from": "The Story of My Heart, 1883",
+"season": "",
+"light": ""
+},
+{
+"text": "Earth and sky were so lovely that they melted our very hearts.",
+"by": "Dorothy Wordsworth",
+"from": "Journals, 1897",
+"season": "",
+"light": ""
+},
+{
+"text": "Many of the phenomena of Winter are suggestive of an inexpressible tenderness and fragile delicacy.",
+"by": "Henry David Thoreau",
+"from": "Walden, 1854",
+"season": "winter",
+"light": ""
+},
+{
+"text": "The clouds broke and vanished, not a crystal was left in the sky, and the stars shone out with pure and tranquil radiance.",
+"by": "John Muir",
+"from": "Steep Trails, 1918",
+"season": "",
+"light": "night"
+},
+{
+"text": "Sorrow is hushed into peace in my heart like the evening among the silent trees.",
+"by": "Rabindranath Tagore",
+"from": "Stray Birds, 1916",
+"season": "",
+"light": "golden"
+},
+{
+"text": "The stars in succession took their stations on the mountain-tops.",
+"by": "Dorothy Wordsworth",
+"from": "Journals, 1897",
+"season": "",
+"light": "night"
+},
+{
+"text": "Frequently consider the connection of all things in the universe and their relation to one another.",
+"by": "Marcus Aurelius",
+"from": "Thoughts, tr. George Long, 1862",
+"season": "",
+"light": ""
+},
+{
+"text": "The moonlight lay upon the hills like snow.",
+"by": "Dorothy Wordsworth",
+"from": "Journals, 1897",
+"season": "",
+"light": ""
+},
+{
+"text": "Do not linger to gather flowers to keep them, but walk on, for flowers will keep themselves blooming all your way.",
+"by": "Rabindranath Tagore",
+"from": "Stray Birds, 1916",
+"season": "",
+"light": ""
+},
+{
+"text": "If the stars should appear one night in a thousand years, how would men believe and adore…",
+"by": "Ralph Waldo Emerson",
+"from": "Nature, 1836",
+"season": "",
+"light": "night"
+},
+{
+"text": "All streets of the mountains lead to the citadel; steep or slow they go up to the core of the hills.",
+"by": "Mary Austin",
+"from": "The Land of Little Rain, 1903",
+"season": "",
+"light": ""
+},
+{
+"text": "How fresh the woods are and calm after the last films of clouds have been wiped from the sky!",
+"by": "John Muir",
+"from": "My First Summer in the Sierra, 1911",
+"season": "",
+"light": ""
+},
+{
+"text": "A light exists in spring\nNot present on the year\nAt any other period.",
+"by": "Emily Dickinson",
+"from": "Poems, 1896",
+"season": "spring",
+"light": ""
+},
+{
+"text": "Thoughts pass in my mind like flocks of ducks in the sky. I hear the voice of their wings.",
+"by": "Rabindranath Tagore",
+"from": "Stray Birds, 1916",
+"season": "",
+"light": ""
+},
+{
+"text": "Give me the splendid silent sun with all his beams full-dazzling…",
+"by": "Walt Whitman",
+"from": "Drum-Taps, 1865",
+"season": "",
+"light": ""
+},
+{
+"text": "Everything harmonizes with me, which is harmonious to thee, O Universe.",
+"by": "Marcus Aurelius",
+"from": "Thoughts, tr. George Long, 1862",
+"season": "",
+"light": ""
+},
+{
+"text": "There is a pleasure in the pathless woods,\nThere is a rapture on the lonely shore,\nThere is society where none intrudes,\nBy the deep Sea, and music in its roar…",
+"by": "Lord Byron",
+"from": "Childe Harold’s Pilgrimage, 1818",
+"season": "",
+"light": ""
+},
+{
+"text": "Full many a glorious morning have I seen\nFlatter the mountain tops with sovereign eye…",
+"by": "William Shakespeare",
+"from": "Sonnet 33, 1609",
+"season": "",
+"light": "dawn"
+},
+{
+"text": "The sunset very rich, flaming purple and crimson showing gloriously through the aisles of the woods.",
+"by": "John Muir",
+"from": "My First Summer in the Sierra, 1911",
+"season": "",
+"light": "golden"
+},
+{
+"text": "Look at the stars! look, look up at the skies!",
+"by": "Gerard Manley Hopkins",
+"from": "Poems, 1918",
+"season": "",
+"light": "night"
+},
+{
+"text": "Come forth into the light of things,\nLet Nature be your teacher.",
+"by": "William Wordsworth",
+"from": "Lyrical Ballads, 1798",
+"season": "",
+"light": ""
+},
+{
+"text": "Hope is the thing with feathers\nThat perches in the soul…",
+"by": "Emily Dickinson",
+"from": "Poems, 1891",
+"season": "",
+"light": ""
+},
+{
+"text": "If Winter comes, can Spring be far behind?",
+"by": "Percy Bysshe Shelley",
+"from": "Ode to the West Wind, 1820",
+"season": "",
+"light": ""
+},
+{
+"text": "Season of mists and mellow fruitfulness,\nClose bosom-friend of the maturing sun…",
+"by": "John Keats",
+"from": "To Autumn, 1820",
+"season": "autumn",
+"light": ""
+},
+{
+"text": "The morns are meeker than they were,\nThe nuts are getting brown…",
+"by": "Emily Dickinson",
+"from": "Poems, 1890",
+"season": "autumn",
+"light": "dawn"
+},
+{
+"text": "We reach forth and strain every nerve, but we seize only a bit of the curtain that hides the infinite from us.",
+"by": "Maria Mitchell",
+"from": "Life, Letters, and Journals, 1896",
+"season": "",
+"light": ""
+},
+{
+"text": "The woods extremely beautiful with all autumnal variety and softness.",
+"by": "Dorothy Wordsworth",
+"from": "Journals, 1897",
+"season": "autumn",
+"light": ""
+},
+{
+"text": "Awake! for Morning in the Bowl of Night\nHas flung the Stone that puts the Stars to Flight…",
+"by": "Omar Khayyam",
+"from": "Rubaiyat, tr. Edward FitzGerald, 1859",
+"season": "",
+"light": ""
+},
+{
+"text": "The health of the eye seems to demand a horizon.",
+"by": "Ralph Waldo Emerson",
+"from": "Nature, 1836",
+"season": "",
+"light": ""
+},
+{
+"text": "By the sea, aware of the sun overhead, and the blue heaven, I feel that there is nothing between me and space.",
+"by": "Richard Jefferies",
+"from": "The Story of My Heart, 1883",
+"season": "",
+"light": ""
+},
+{
+"text": "Every summer day is a workday to be confidently counted on, the short dashes of rain forming, not interruptions, but rests.",
+"by": "John Muir",
+"from": "Our National Parks, 1901",
+"season": "summer",
+"light": ""
+},
+{
+"text": "I believe a leaf of grass is no less than the journey work of the stars…",
+"by": "Walt Whitman",
+"from": "Leaves of Grass, 1891",
+"season": "",
+"light": "night"
+},
+{
+"text": "That is happiness; to be dissolved into something complete and great.",
+"by": "Willa Cather",
+"from": "My Ántonia, 1918",
+"season": "",
+"light": ""
+},
+{
+"text": "The rainbow hills, the tender bluish mists, the luminous radiance of the spring, have the lotus charm.",
+"by": "Mary Austin",
+"from": "The Land of Little Rain, 1903",
+"season": "spring",
+"light": ""
+},
+{
+"text": "I’m so glad I live in a world where there are Octobers.",
+"by": "L. M. Montgomery",
+"from": "Anne of Green Gables, 1908",
+"season": "autumn",
+"light": ""
+},
+{
+"text": "The highest excellence is like (that of) water.",
+"by": "Lao Tzu",
+"from": "Tao Teh King, tr. James Legge, 1891",
+"season": "",
+"light": ""
+},
+{
+"text": "A violent wind does not last for a whole morning; a sudden rain does not last for the whole day.",
+"by": "Lao Tzu",
+"from": "Tao Teh King, tr. James Legge, 1891",
+"season": "",
+"light": ""
+},
+{
+"text": "Give thyself time to learn something new and good, and cease to be whirled around.",
+"by": "Marcus Aurelius",
+"from": "Thoughts, tr. George Long, 1862",
+"season": "",
+"light": ""
+},
+{
+"text": "To make a prairie it takes a clover and one bee,\nOne clover, and a bee,\nAnd revery.",
+"by": "Emily Dickinson",
+"from": "Poems, 1896",
+"season": "",
+"light": ""
+},
+{
+"text": "Haste not, be at rest, this Now is eternity.",
+"by": "Richard Jefferies",
+"from": "The Story of My Heart, 1883",
+"season": "",
+"light": ""
+},
+{
+"text": "The still trees only gently bowed their heads, as if listening to the wind.",
+"by": "Dorothy Wordsworth",
+"from": "Journals, 1897",
+"season": "",
+"light": ""
+},
+{
+"text": "The surface of the water quite still, like a dim mirror.",
+"by": "Dorothy Wordsworth",
+"from": "Journals, 1897",
+"season": "",
+"light": ""
+},
+{
 "text": "Boats sail on the rivers,\nAnd ships sail on the seas;\nBut clouds that sail across the sky\nAre prettier far than these.",
 "by": "Christina Rossetti",
 "from": "Sing-Song, 1872",
+"season": "",
+"light": ""
+},
+{
+"text": "A leaf, a drop, a crystal, a moment of time is related to the whole, and partakes of the perfection of the whole.",
+"by": "Ralph Waldo Emerson",
+"from": "Nature, 1836",
+"season": "",
+"light": ""
+},
+{
+"text": "Every day opens and closes like a flower, noiseless, effortless.",
+"by": "John Muir",
+"from": "My First Summer in the Sierra, 1911",
+"season": "",
+"light": ""
+},
+{
+"text": "The long slender bars of cloud float like fishes in the sea of crimson light.",
+"by": "Ralph Waldo Emerson",
+"from": "Nature, 1836",
+"season": "",
+"light": ""
+},
+{
+"text": "We are such stuff\nAs dreams are made on…",
+"by": "William Shakespeare",
+"from": "The Tempest, 1623",
+"season": "",
+"light": ""
+},
+{
+"text": "Not the law, but the land sets the limit.",
+"by": "Mary Austin",
+"from": "The Land of Little Rain, 1903",
+"season": "",
+"light": ""
+},
+{
+"text": "Who has seen the wind?\nNeither I nor you:\nBut when the leaves hang trembling\nThe wind is passing thro’.",
+"by": "Christina Rossetti",
+"from": "Sing-Song, 1872",
+"season": "",
+"light": ""
+},
+{
+"text": "A sweet sound of water falling into the quiet Lake.",
+"by": "Dorothy Wordsworth",
+"from": "Journals, 1897",
+"season": "",
+"light": ""
+},
+{
+"text": "The cool night-air, all the influences, the silence, with those far-off eternal stars, do me good.",
+"by": "Walt Whitman",
+"from": "Specimen Days, 1882",
+"season": "",
+"light": "night"
+},
+{
+"text": "Look round at the courses of the stars, as if thou wert going along with them…",
+"by": "Marcus Aurelius",
+"from": "Thoughts, tr. George Long, 1862",
+"season": "",
+"light": "night"
+},
+{
+"text": "When we try to pick out anything by itself, we find it hitched to everything else in the universe.",
+"by": "John Muir",
+"from": "My First Summer in the Sierra, 1911",
+"season": "",
+"light": ""
+},
+{
+"text": "Climb the mountains and get their good tidings.",
+"by": "John Muir",
+"from": "Our National Parks, 1901",
+"season": "",
+"light": ""
+},
+{
+"text": "The moon was but a chin of gold\nA night or two ago…",
+"by": "Emily Dickinson",
+"from": "Poems, 1896",
+"season": "",
+"light": "night"
+},
+{
+"text": "In the woods, we return to reason and faith.",
+"by": "Ralph Waldo Emerson",
+"from": "Nature, 1836",
+"season": "",
+"light": ""
+},
+{
+"text": "And for all this, nature is never spent;\nThere lives the dearest freshness deep down things…",
+"by": "Gerard Manley Hopkins",
+"from": "Poems, 1918",
+"season": "",
+"light": ""
+},
+{
+"text": "Night is a dead monotonous period under a roof; but in the open world it passes lightly, with its stars and dews and perfumes…",
+"by": "Robert Louis Stevenson",
+"from": "Travels with a Donkey, 1879",
+"season": "",
+"light": "night"
+},
+{
+"text": "I linger long, enjoying the sundown, the glow, the streak’d sky, the heights, distances, shadows.",
+"by": "Walt Whitman",
+"from": "Specimen Days, 1882",
+"season": "",
+"light": "golden"
+},
+{
+"text": "The daylight fades, the color spell is broken, and the forest breathes free in the night breeze beneath the stars.",
+"by": "John Muir",
+"from": "My First Summer in the Sierra, 1911",
+"season": "",
+"light": "night"
+},
+{
+"text": "It is a truth universally acknowledged, that a single man in possession of a good fortune must be in want of a wife.",
+"by": "Jane Austen",
+"from": "Pride and Prejudice, 1813",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "For what do we live, but to make sport for our neighbours, and laugh at them in our turn?",
+"by": "Jane Austen",
+"from": "Pride and Prejudice, 1813",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "Angry people are not always wise.",
+"by": "Jane Austen",
+"from": "Pride and Prejudice, 1813",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "I declare after all there is no enjoyment like reading!",
+"by": "Jane Austen",
+"from": "Pride and Prejudice, 1813",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "Silly things do cease to be silly if they are done by sensible people in an impudent way.",
+"by": "Jane Austen",
+"from": "Emma, 1815",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "One half of the world cannot understand the pleasures of the other.",
+"by": "Jane Austen",
+"from": "Emma, 1815",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "The person, be it gentleman or lady, who has not pleasure in a good novel, must be intolerably stupid.",
+"by": "Jane Austen",
+"from": "Northanger Abbey, 1817",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "It was the best of times, it was the worst of times…",
+"by": "Charles Dickens",
+"from": "A Tale of Two Cities, 1859",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "It is a far, far better thing that I do, than I have ever done…",
+"by": "Charles Dickens",
+"from": "A Tale of Two Cities, 1859",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "There is nothing in the world so irresistibly contagious as laughter and good-humour.",
+"by": "Charles Dickens",
+"from": "A Christmas Carol, 1843",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "Procrastination is the thief of time. Collar him!",
+"by": "Charles Dickens",
+"from": "David Copperfield, 1850",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "Take nothing on its looks; take everything on evidence. There’s no better rule.",
+"by": "Charles Dickens",
+"from": "Great Expectations, 1861",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "Heaven knows we need never be ashamed of our tears…",
+"by": "Charles Dickens",
+"from": "Great Expectations, 1861",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "The only way to get rid of a temptation is to yield to it.",
+"by": "Oscar Wilde",
+"from": "The Picture of Dorian Gray, 1890",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "There is only one thing in the world worse than being talked about, and that is not being talked about.",
+"by": "Oscar Wilde",
+"from": "The Picture of Dorian Gray, 1890",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "Nowadays people know the price of everything and the value of nothing.",
+"by": "Oscar Wilde",
+"from": "The Picture of Dorian Gray, 1890",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "The truth is rarely pure and never simple.",
+"by": "Oscar Wilde",
+"from": "The Importance of Being Earnest, 1895",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "I never travel without my diary. One should always have something sensational to read in the train.",
+"by": "Oscar Wilde",
+"from": "The Importance of Being Earnest, 1895",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "To lose one parent, Mr. Worthing, may be regarded as a misfortune; to lose both looks like carelessness.",
+"by": "Oscar Wilde",
+"from": "The Importance of Being Earnest, 1895",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "We are all in the gutter, but some of us are looking at the stars.",
+"by": "Oscar Wilde",
+"from": "Lady Windermere’s Fan, 1892",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "I can resist everything except temptation.",
+"by": "Oscar Wilde",
+"from": "Lady Windermere’s Fan, 1892",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "Experience is the name every one gives to their mistakes.",
+"by": "Oscar Wilde",
+"from": "Lady Windermere’s Fan, 1892",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "Truth is stranger than fiction, but it is because Fiction is obliged to stick to possibilities; Truth isn’t.",
+"by": "Mark Twain",
+"from": "Following the Equator, 1897",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "It is easier to stay out than get out.",
+"by": "Mark Twain",
+"from": "Following the Equator, 1897",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "Truth is the most valuable thing we have. Let us economize it.",
+"by": "Mark Twain",
+"from": "Following the Equator, 1897",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "Few of us can stand prosperity. Another man’s, I mean.",
+"by": "Mark Twain",
+"from": "Following the Equator, 1897",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "Don’t part with your illusions. When they are gone you may still exist but you have ceased to live.",
+"by": "Mark Twain",
+"from": "Following the Equator, 1897",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "When angry, count four; when very angry, swear.",
+"by": "Mark Twain",
+"from": "Pudd’nhead Wilson, 1894",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "Cauliflower is nothing but cabbage with a college education.",
+"by": "Mark Twain",
+"from": "Pudd’nhead Wilson, 1894",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "Courage is resistance to fear, mastery of fear — not absence of fear.",
+"by": "Mark Twain",
+"from": "Pudd’nhead Wilson, 1894",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "Nothing so needs reforming as other people’s habits.",
+"by": "Mark Twain",
+"from": "Pudd’nhead Wilson, 1894",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "Few things are harder to put up with than the annoyance of a good example.",
+"by": "Mark Twain",
+"from": "Pudd’nhead Wilson, 1894",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "Why is it that we rejoice at a birth and grieve at a funeral? It is because we are not the person involved.",
+"by": "Mark Twain",
+"from": "Pudd’nhead Wilson, 1894",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "Travel is fatal to prejudice, bigotry, and narrow-mindedness…",
+"by": "Mark Twain",
+"from": "The Innocents Abroad, 1869",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "Work consists of whatever a body is obliged to do, and that Play consists of whatever a body is not obliged to do.",
+"by": "Mark Twain",
+"from": "The Adventures of Tom Sawyer, 1876",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "We said there warn’t no home like a raft, after all.",
+"by": "Mark Twain",
+"from": "Adventures of Huckleberry Finn, 1884",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "We’re all mad here.",
+"by": "Lewis Carroll",
+"from": "Alice’s Adventures in Wonderland, 1865",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "It’s no use going back to yesterday, because I was a different person then.",
+"by": "Lewis Carroll",
+"from": "Alice’s Adventures in Wonderland, 1865",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "Why, sometimes I’ve believed as many as six impossible things before breakfast.",
+"by": "Lewis Carroll",
+"from": "Through the Looking-Glass, 1871",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "It’s a poor sort of memory that only works backwards…",
+"by": "Lewis Carroll",
+"from": "Through the Looking-Glass, 1871",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "It takes all the running you can do, to keep in the same place.",
+"by": "Lewis Carroll",
+"from": "Through the Looking-Glass, 1871",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "You see, but you do not observe.",
+"by": "Arthur Conan Doyle",
+"from": "The Adventures of Sherlock Holmes, 1892",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "It is a capital mistake to theorise before one has data.",
+"by": "Arthur Conan Doyle",
+"from": "The Adventures of Sherlock Holmes, 1892",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "There is nothing more deceptive than an obvious fact…",
+"by": "Arthur Conan Doyle",
+"from": "The Adventures of Sherlock Holmes, 1892",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "My name is Sherlock Holmes. It is my business to know what other people don’t know.",
+"by": "Arthur Conan Doyle",
+"from": "The Adventures of Sherlock Holmes, 1892",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "When you have eliminated the impossible, whatever remains, however improbable, must be the truth…",
+"by": "Arthur Conan Doyle",
+"from": "The Sign of the Four, 1890",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "Beware; for I am fearless, and therefore powerful.",
+"by": "Mary Shelley",
+"from": "Frankenstein, 1818",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "Nothing is so painful to the human mind as a great and sudden change.",
+"by": "Mary Shelley",
+"from": "Frankenstein, 1818",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "We learn from failure, not from success!",
+"by": "Bram Stoker",
+"from": "Dracula, 1897",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "There are darknesses in life and there are lights…",
+"by": "Bram Stoker",
+"from": "Dracula, 1897",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "Listen to them — the children of the night. What music they make!",
+"by": "Bram Stoker",
+"from": "Dracula, 1897",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "I am no bird; and no net ensnares me…",
+"by": "Charlotte Brontë",
+"from": "Jane Eyre, 1847",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "Whatever our souls are made of, his and mine are the same…",
+"by": "Emily Brontë",
+"from": "Wuthering Heights, 1847",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "It is not down in any map; true places never are.",
+"by": "Herman Melville",
+"from": "Moby-Dick, 1851",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "I know not all that may be coming, but be it what it will, I’ll go to it laughing.",
+"by": "Herman Melville",
+"from": "Moby-Dick, 1851",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "Call me Ishmael.",
+"by": "Herman Melville",
+"from": "Moby-Dick, 1851",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "To travel hopefully is a better thing than to arrive, and the true success is to labour.",
+"by": "Robert Louis Stevenson",
+"from": "Virginibus Puerisque, 1881",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "I’m not afraid of storms, for I’m learning how to sail my ship.",
+"by": "Louisa May Alcott",
+"from": "Little Women, 1868",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "There is no place like home.",
+"by": "L. Frank Baum",
+"from": "The Wonderful Wizard of Oz, 1900",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "The unforeseen does not exist…",
+"by": "Jules Verne",
+"from": "Around the World in Eighty Days, 1873",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "The sea is everything.",
+"by": "Jules Verne",
+"from": "Twenty Thousand Leagues under the Sea, 1870",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "We are always getting away from the present moment.",
+"by": "H. G. Wells",
+"from": "The Time Machine, 1895",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "It is a law of nature we overlook, that intellectual versatility is the compensation for change, danger, and trouble.",
+"by": "H. G. Wells",
+"from": "The Time Machine, 1895",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "No one would have believed in the last years of the nineteenth century that this world was being watched keenly and closely by intelligences greater than man’s…",
+"by": "H. G. Wells",
+"from": "The War of the Worlds, 1898",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "Men are disturbed not by the things which happen, but by the opinions about the things…",
+"by": "Epictetus",
+"from": "Discourses and Encheiridion",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "Lose no time; be always employ’d in something useful; cut off all unnecessary actions.",
+"by": "Benjamin Franklin",
+"from": "Autobiography, 1791",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "So convenient a thing it is to be a reasonable creature, since it enables one to find or make a reason for everything one has a mind to do.",
+"by": "Benjamin Franklin",
+"from": "Autobiography, 1791",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "The greatest thing in the world is for a man to know that he is his own.",
+"by": "Michel de Montaigne",
+"from": "Essays, 1580",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "If a man should importune me to give a reason why I loved him, I find it could no otherwise be expressed, than by making answer: because it was he, because it was I.",
+"by": "Michel de Montaigne",
+"from": "Essays, 1580",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "When I play with my cat who knows whether I do not make her more sport than she makes me?",
+"by": "Michel de Montaigne",
+"from": "Essays, 1580",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "There is nothing more difficult to take in hand, more perilous to conduct, or more uncertain in its success, than to take the lead in the introduction of a new order of things…",
+"by": "Niccolò Machiavelli",
+"from": "The Prince, 1532",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "All warfare is based on deception.",
+"by": "Sun Tzu",
+"from": "The Art of War",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "There is no instance of a country having benefited from prolonged warfare.",
+"by": "Sun Tzu",
+"from": "The Art of War",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "If you know the enemy and know yourself, you need not fear the result of a hundred battles.",
+"by": "Sun Tzu",
+"from": "The Art of War",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "Learning without thought is labour lost; thought without learning is perilous.",
+"by": "Confucius",
+"from": "The Analects",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "The cautious seldom err.",
+"by": "Confucius",
+"from": "The Analects",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "When you know a thing, to hold that you know it; and when you do not know a thing, to allow that you do not know it; — this is knowledge.",
+"by": "Confucius",
+"from": "The Analects",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "What the superior man seeks, is in himself. What the mean man seeks, is in others.",
+"by": "Confucius",
+"from": "The Analects",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "The unexamined life is not worth living…",
+"by": "Plato",
+"from": "Apology",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "The beginning is the most important part of any work…",
+"by": "Plato",
+"from": "The Republic",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "Slow and steady wins the race.",
+"by": "Aesop",
+"from": "Fables",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "Do not count your chickens before they are hatched.",
+"by": "Aesop",
+"from": "Fables",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "There is grandeur in this view of life…",
+"by": "Charles Darwin",
+"from": "On the Origin of Species, 1859",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "From so simple a beginning endless forms most beautiful and most wonderful have been, and are being, evolved.",
+"by": "Charles Darwin",
+"from": "On the Origin of Species, 1859",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "Nothing can be more improving to a young naturalist, than a journey in distant countries.",
+"by": "Charles Darwin",
+"from": "The Voyage of the Beagle, 1839",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "Ignorance more frequently begets confidence than does knowledge…",
+"by": "Charles Darwin",
+"from": "The Descent of Man, 1871",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "You have seen how a man was made a slave; you shall see how a slave was made a man.",
+"by": "Frederick Douglass",
+"from": "Narrative of the Life, 1845",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "I sit with Shakespeare and he winces not.",
+"by": "W. E. B. Du Bois",
+"from": "The Souls of Black Folk, 1903",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "Success is to be measured not so much by the position that one has reached in life as by the obstacles which he has overcome…",
+"by": "Booker T. Washington",
+"from": "Up from Slavery, 1901",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "I do not wish them to have power over men; but over themselves.",
+"by": "Mary Wollstonecraft",
+"from": "A Vindication of the Rights of Woman, 1792",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "A foolish consistency is the hobgoblin of little minds…",
+"by": "Ralph Waldo Emerson",
+"from": "Essays, 1841",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "To be great is to be misunderstood.",
+"by": "Ralph Waldo Emerson",
+"from": "Essays, 1841",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "Nothing great was ever achieved without enthusiasm.",
+"by": "Ralph Waldo Emerson",
+"from": "Essays, 1841",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "Let us have faith that right makes might, and in that faith let us to the end dare to do our duty as we understand it.",
+"by": "Abraham Lincoln",
+"from": "Cooper Union address, 1860",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "We have it in our power to begin the world over again.",
+"by": "Thomas Paine",
+"from": "Common Sense, 1776",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "A long habit of not thinking a thing WRONG, gives it a superficial appearance of being RIGHT…",
+"by": "Thomas Paine",
+"from": "Common Sense, 1776",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "ACQUAINTANCE, n. A person whom we know well enough to borrow from, but not well enough to lend to.",
+"by": "Ambrose Bierce",
+"from": "The Devil’s Dictionary, 1911",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "BORE, n. A person who talks when you wish him to listen.",
+"by": "Ambrose Bierce",
+"from": "The Devil’s Dictionary, 1911",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "EGOTIST, n. A person of low taste, more interested in himself than in me.",
+"by": "Ambrose Bierce",
+"from": "The Devil’s Dictionary, 1911",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "YEAR, n. A period of three hundred and sixty-five disappointments.",
+"by": "Ambrose Bierce",
+"from": "The Devil’s Dictionary, 1911",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "ONCE, adv. Enough.",
+"by": "Ambrose Bierce",
+"from": "The Devil’s Dictionary, 1911",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "I like work: it fascinates me. I can sit and look at it for hours.",
+"by": "Jerome K. Jerome",
+"from": "Three Men in a Boat, 1889",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "It always does seem to me that I am doing more work than I should do.",
+"by": "Jerome K. Jerome",
+"from": "Three Men in a Boat, 1889",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "It is impossible to enjoy idling thoroughly unless one has plenty of work to do.",
+"by": "Jerome K. Jerome",
+"from": "Idle Thoughts of an Idle Fellow, 1886",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "There is no such thing on earth as an uninteresting subject; the only thing that can exist is an uninterested person.",
+"by": "G. K. Chesterton",
+"from": "Heretics, 1905",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "An inconvenience is only an adventure wrongly considered.",
+"by": "G. K. Chesterton",
+"from": "All Things Considered, 1908",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "There is no book so bad but it has something good in it.",
+"by": "Miguel de Cervantes",
+"from": "Don Quixote, 1605",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "Where there’s music there can’t be mischief.",
+"by": "Miguel de Cervantes",
+"from": "Don Quixote, 1605",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "Let us cultivate our garden.",
+"by": "Voltaire",
+"from": "Candide, 1759",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "Taking a new step, uttering a new word is what they fear most.",
+"by": "Fyodor Dostoevsky",
+"from": "Crime and Punishment, 1866",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "Happy families are all alike; every unhappy family is unhappy in its own way.",
+"by": "Leo Tolstoy",
+"from": "Anna Karenina, 1878",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "The supreme happiness of life consists in the conviction that one is loved…",
+"by": "Victor Hugo",
+"from": "Les Misérables, 1862",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "All human wisdom is summed up in these two words: wait and hope.",
+"by": "Alexandre Dumas",
+"from": "The Count of Monte Cristo, 1844",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "There is neither happiness nor misery in the world; there is only the comparison of one state with another, nothing more.",
+"by": "Alexandre Dumas",
+"from": "The Count of Monte Cristo, 1844",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "They who dream by day are cognizant of many things which escape those who dream only by night.",
+"by": "Edgar Allan Poe",
+"from": "Works",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "What do we live for, if it is not to make life less difficult to each other?",
+"by": "George Eliot",
+"from": "Middlemarch, 1871",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "If we had a keen vision and feeling of all ordinary human life, it would be like hearing the grass grow and the squirrel’s heart beat…",
+"by": "George Eliot",
+"from": "Middlemarch, 1871",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "One must still have chaos in one, to give birth to a dancing star.",
+"by": "Friedrich Nietzsche",
+"from": "Thus Spake Zarathustra",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "He who fights with monsters should be careful lest he thereby become a monster.",
+"by": "Friedrich Nietzsche",
+"from": "Beyond Good and Evil, 1886",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "The heart has its reasons, which reason does not know.",
+"by": "Blaise Pascal",
+"from": "Pensées, 1670",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "Man is but a reed, the most feeble thing in nature; but he is a thinking reed.",
+"by": "Blaise Pascal",
+"from": "Pensées, 1670",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "The eternal silence of these infinite spaces frightens me.",
+"by": "Blaise Pascal",
+"from": "Pensées, 1670",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "Some books are to be tasted, others to be swallowed, and some few to be chewed and digested…",
+"by": "Francis Bacon",
+"from": "Essays, 1625",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "Reading maketh a full man; conference a ready man; and writing an exact man.",
+"by": "Francis Bacon",
+"from": "Essays, 1625",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "All the world’s a stage,\nAnd all the men and women merely players…",
+"by": "William Shakespeare",
+"from": "As You Like It",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "Lord, what fools these mortals be!",
+"by": "William Shakespeare",
+"from": "A Midsummer Night’s Dream",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "There are more things in heaven and earth, Horatio,\nThan are dreamt of in your philosophy.",
+"by": "William Shakespeare",
+"from": "Hamlet",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "Cowards die many times before their deaths;\nThe valiant never taste of death but once.",
+"by": "William Shakespeare",
+"from": "Julius Caesar",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "Love all, trust a few,\nDo wrong to none…",
+"by": "William Shakespeare",
+"from": "All’s Well That Ends Well",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "Hell is empty,\nAnd all the devils are here.",
+"by": "William Shakespeare",
+"from": "The Tempest",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "So we beat on, boats against the current, borne back ceaselessly into the past.",
+"by": "F. Scott Fitzgerald",
+"from": "The Great Gatsby, 1925",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "When a man is tired of London, he is tired of life…",
+"by": "Samuel Johnson",
+"from": "in Boswell’s Life of Johnson, 1791",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "No man but a blockhead ever wrote, except for money.",
+"by": "Samuel Johnson",
+"from": "in Boswell’s Life of Johnson, 1791",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "We had seen God in His splendours…",
+"by": "Ernest Shackleton",
+"from": "South, 1919",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "We had pierced the veneer of outside things.",
+"by": "Ernest Shackleton",
+"from": "South, 1919",
+"season": "",
+"light": "",
+"wide": true
+},
+{
+"text": "Olympus Mons on Mars is about two and a half times as tall as Mount Everest.",
+"by": "Did you know?",
+"from": "Space",
+"season": "",
+"light": ""
+},
+{
+"text": "Saturn is the only planet in the solar system less dense than water.",
+"by": "Did you know?",
+"from": "Space",
+"season": "",
+"light": ""
+},
+{
+"text": "Jupiter’s Great Red Spot is a storm wider than the Earth.",
+"by": "Did you know?",
+"from": "Space",
+"season": "",
+"light": ""
+},
+{
+"text": "The Space Station circles the Earth about every 93 minutes, more than 15 times a day.",
+"by": "Did you know?",
+"from": "Space",
+"season": "",
+"light": ""
+},
+{
+"text": "Uranus lies on its side, so each pole gets around 42 years of sunlight, then 42 years of darkness.",
+"by": "Did you know?",
+"from": "Space",
+"season": "",
+"light": ""
+},
+{
+"text": "Neptune was predicted by mathematics before anyone saw it through a telescope and knew what it was.",
+"by": "Did you know?",
+"from": "Space",
+"season": "",
+"light": ""
+},
+{
+"text": "Only 66 years passed between the first powered flight and the first steps on the Moon.",
+"by": "Did you know?",
+"from": "Space",
+"season": "",
+"light": ""
+},
+{
+"text": "There was teaching at Oxford by 1096, more than two centuries before the Aztecs founded Tenochtitlan.",
+"by": "Did you know?",
+"from": "History",
+"season": "",
+"light": ""
+},
+{
+"text": "The shortest war on record, between Britain and Zanzibar in 1896, lasted less than an hour.",
+"by": "Did you know?",
+"from": "History",
+"season": "",
+"light": ""
+},
+{
+"text": "Gustave Eiffel was given the income from his tower for only 20 years.",
+"by": "Did you know?",
+"from": "History",
+"season": "",
+"light": ""
+},
+{
+"text": "The last woolly mammoths lived on Wrangel Island until about 4,000 years ago, centuries after the Great Pyramid was built.",
+"by": "Did you know?",
+"from": "History",
+"season": "",
+"light": ""
+},
+{
+"text": "An early fax machine was patented in 1843, decades before the telephone.",
+"by": "Did you know?",
+"from": "History",
+"season": "",
+"light": ""
+},
+{
+"text": "The Library of Congress began again in 1815 with 6,487 books bought from Thomas Jefferson.",
+"by": "Did you know?",
+"from": "History",
+"season": "",
+"light": ""
+},
+{
+"text": "The Hundred Years’ War lasted 116 years.",
+"by": "Did you know?",
+"from": "History",
+"season": "",
+"light": ""
+},
+{
+"text": "In 1518 a dancing plague struck Strasbourg. People danced for days.",
+"by": "Did you know?",
+"from": "History",
+"season": "",
+"light": ""
+},
+{
+"text": "A clay tablet about 3,750 years old holds a customer’s complaint about poor-quality copper.",
+"by": "Did you know?",
+"from": "History",
+"season": "",
+"light": ""
+},
+{
+"text": "One of the world’s oldest wooden buildings, at Hōryū-ji in Japan, was rebuilt at least 1,300 years ago.",
+"by": "Did you know?",
+"from": "History",
+"season": "",
+"light": ""
+},
+{
+"text": "Michigan has the longest freshwater coastline of any state.",
+"by": "Did you know?",
+"from": "Michigan",
+"season": "",
+"light": ""
+},
+{
+"text": "The Great Lakes hold 21% of the world’s surface fresh water.",
+"by": "Did you know?",
+"from": "Michigan",
+"season": "",
+"light": ""
+},
+{
+"text": "The country’s first mile of concrete road was laid on Woodward Avenue in 1909, between 6 Mile and 7 Mile.",
+"by": "Did you know?",
+"from": "Michigan",
+"season": "",
+"light": ""
+},
+{
+"text": "An octopus has three hearts.",
+"by": "Did you know?",
+"from": "Animals",
+"season": "",
+"light": ""
+},
+{
+"text": "Wombats leave cube-shaped droppings.",
+"by": "Did you know?",
+"from": "Animals",
+"season": "",
+"light": ""
+},
+{
+"text": "Honey bees tell each other where to find flowers by dancing.",
+"by": "Did you know?",
+"from": "Animals",
+"season": "",
+"light": ""
+},
+{
+"text": "A group of flamingos is called a flamboyance.",
+"by": "Did you know?",
+"from": "Animals",
+"season": "",
+"light": ""
+},
+{
+"text": "The Arctic tern sees more daylight than any other creature on the planet.",
+"by": "Did you know?",
+"from": "Animals",
+"season": "",
+"light": ""
+},
+{
+"text": "One stranded blue whale had a heart that weighed 400 pounds.",
+"by": "Did you know?",
+"from": "Animals",
+"season": "",
+"light": ""
+},
+{
+"text": "Reindeer eyes change colour, from gold in summer to blue in winter.",
+"by": "Did you know?",
+"from": "Animals",
+"season": "",
+"light": ""
+},
+{
+"text": "Pando, in Utah, looks like a forest. It is one aspen tree with about 47,000 stems.",
+"by": "Did you know?",
+"from": "Nature",
+"season": "",
+"light": ""
+},
+{
+"text": "Lightning can heat the air to about 54,000 °F.",
+"by": "Did you know?",
+"from": "Nature",
+"season": "",
+"light": ""
+},
+{
+"text": "To a botanist, bananas are berries.",
+"by": "Did you know?",
+"from": "Nature",
+"season": "",
+"light": ""
+},
+{
+"text": "Some bamboo can grow 36 inches in 24 hours.",
+"by": "Did you know?",
+"from": "Nature",
+"season": "",
+"light": ""
+},
+{
+"text": "The largest cold desert in the world is Antarctica.",
+"by": "Did you know?",
+"from": "Nature",
+"season": "",
+"light": ""
+},
+{
+"text": "Hot water has been seen to freeze faster than cold water. It is called the Mpemba effect.",
+"by": "Did you know?",
+"from": "Science",
+"season": "",
+"light": ""
+},
+{
+"text": "When lightning strikes sand, it can leave a tube of natural glass, called a fulgurite.",
+"by": "Did you know?",
+"from": "Science",
+"season": "",
+"light": ""
+},
+{
+"text": "Grace Hopper liked to tell the story of a real moth that caused trouble in an early computer.",
+"by": "Did you know?",
+"from": "Science",
+"season": "",
+"light": ""
+},
+{
+"text": "A deck of 52 cards can be shuffled into more orders than there are atoms on Earth.",
+"by": "Did you know?",
+"from": "Science",
+"season": "",
+"light": ""
+},
+{
+"text": "Marie Curie’s papers are still radioactive, and are kept in lead-lined boxes.",
+"by": "Did you know?",
+"from": "Science",
+"season": "",
+"light": ""
+},
+{
+"text": "Scotland’s national animal is the unicorn.",
+"by": "Did you know?",
+"from": "Scotland",
+"season": "",
+"light": ""
+},
+{
+"text": "True Lies, in 1994, was the first film with a budget of over 100 million dollars.",
+"by": "Did you know?",
+"from": "Film",
+"season": "",
+"light": ""
+},
+{
+"text": "The T. rex roar in Jurassic Park mixes a lion, a tiger, a baby elephant, alligators and crocodiles.",
+"by": "Did you know?",
+"from": "Film",
+"season": "",
+"light": ""
+},
+{
+"text": "Roundhay Garden Scene, shot in 1888, is believed to be the oldest surviving film.",
+"by": "Did you know?",
+"from": "Film",
+"season": "",
+"light": ""
+},
+{
+"text": "A court ordered every copy of Nosferatu destroyed. Several prints survived.",
+"by": "Did you know?",
+"from": "Film",
+"season": "",
+"light": ""
+},
+{
+"text": "Mario was first called Jumpman, and he was a carpenter.",
+"by": "Did you know?",
+"from": "Games",
+"season": "",
+"light": ""
+},
+{
+"text": "Nintendo was founded in 1889 to make playing cards.",
+"by": "Did you know?",
+"from": "Games",
+"season": "",
+"light": ""
+},
+{
+"text": "Tetris got its name from “tetra”, Greek for four, and tennis, its inventor’s favourite sport.",
+"by": "Did you know?",
+"from": "Games",
+"season": "",
+"light": ""
+},
+{
+"text": "The Konami Code was first used in the NES release of Gradius, in 1986.",
+"by": "Did you know?",
+"from": "Games",
 "season": "",
 "light": ""
 }

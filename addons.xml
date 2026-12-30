@@ -1,8 +1,8 @@
 <?xml version='1.0' encoding='utf-8'?>
-<addons><addon id="skin.aurel" name="AUREL" version="1.2.0" provider-name="AUREL Project">
+<addons><addon id="skin.aurel" name="AUREL" version="1.3.0" provider-name="AUREL Project">
   <requires>
     <import addon="xbmc.gui" version="5.17.0" />
-    <import addon="script.aurel.atmospheres" version="1.2.0" />
+    <import addon="script.aurel.atmospheres" version="1.3.0" />
   </requires>
   <extension point="xbmc.gui.skin" debugging="false">
     <res width="3840" height="2160" aspect="16:9" default="true" folder="xml" />
@@ -18,7 +18,7 @@
       <fanart>resources/fanart.jpg</fanart>
     </assets>
   </extension>
-</addon><addon id="script.aurel.atmospheres" name="AUREL Atmospheres" version="1.2.0" provider-name="AUREL Project">
+</addon><addon id="script.aurel.atmospheres" name="AUREL Atmospheres" version="1.3.0" provider-name="AUREL Project">
   <requires>
     <import addon="xbmc.python" version="3.0.1" />
   </requires>
