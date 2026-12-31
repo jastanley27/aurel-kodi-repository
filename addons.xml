@@ -1,8 +1,8 @@
 <?xml version='1.0' encoding='utf-8'?>
-<addons><addon id="skin.aurel" name="AUREL" version="1.7.0" provider-name="AUREL Project">
+<addons><addon id="skin.aurel" name="AUREL" version="1.8.0" provider-name="AUREL Project">
   <requires>
     <import addon="xbmc.gui" version="5.17.0" />
-    <import addon="script.aurel.atmospheres" version="1.7.0" />
+    <import addon="script.aurel.atmospheres" version="1.8.0" />
   </requires>
   <extension point="xbmc.gui.skin" debugging="false">
     <res width="3840" height="2160" aspect="16:9" default="true" folder="xml" />
@@ -10,7 +10,8 @@
   <extension point="xbmc.addon.metadata">
     <summary lang="en_GB">Living Landscape: a cinematic, atmosphere-led skin for Kodi 21.</summary>
     <description lang="en_GB">AUREL is an original Kodi skin built around a living landscape that follows the season, the hour and the weather. Continue Watching connects to POV automatically when it is installed, and to your Kodi library otherwise.</description>
-    <news>1.7.0: eighty more nature scenes, thirty-two of them with wild animals. They now take turns, on Home too. An offer to skip the credits. Continue Watching starts with what you watched last, with a button to change it.
+    <news>1.8.0: an offer to skip the intro of an episode. Left alone for about three minutes, AUREL drifts into Atmospheres; any button brings back your page.
+1.7.0: eighty more nature scenes, thirty-two of them with wild animals. They now take turns, on Home too. An offer to skip the credits. Continue Watching starts with what you watched last, with a button to change it.
 1.6.3: a lighter, cleaner slow zoom into the Roman space pictures. Tidier Episodes page.
 1.6.2: Beethoven, Mozart and Vivaldi. The Four Seasons follow the season outside.
 1.6.1: a different song every time the music starts, and almost three times as much music.
@@ -28,7 +29,7 @@
       <fanart>resources/fanart.jpg</fanart>
     </assets>
   </extension>
-</addon><addon id="script.aurel.atmospheres" name="AUREL Atmospheres" version="1.7.0" provider-name="AUREL Project">
+</addon><addon id="script.aurel.atmospheres" name="AUREL Atmospheres" version="1.8.0" provider-name="AUREL Project">
   <requires>
     <import addon="xbmc.python" version="3.0.1" />
   </requires>
